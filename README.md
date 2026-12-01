@@ -28,9 +28,7 @@ I'm currently working on strengthening my programming fundamentals and expanding
 
 Here are some of the projects I'm currently working on:
 
-- 🔹 Project 1
-- 🔹 Project 2
-- 🔹 Project 3
+- https://github.com/KARTHIKEYAN69002/pdf-for-life
 
 ## 🤝 Let's Connect
 
