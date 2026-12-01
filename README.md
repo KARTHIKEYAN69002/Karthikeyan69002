@@ -1,16 +1,43 @@
-## Hi there 👋
+# 👋 Hi, I'm Karthikeyan!
 
-<!--
-**KARTHIKEYAN69002/Karthikeyan69002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student passionate about programming, software development, cybersecurity, and learning new technologies.
 
-Here are some ideas to get you started:
+I enjoy building projects, solving problems, and continuously improving my technical skills through hands-on development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Computer Science Student
+- 💻 Interested in Software Development
+- 🔐 Exploring Cybersecurity and cloud
+- 🌐 Learning Distributed Systems
+- 📚 Always learning and building
+
+## 🛠️ Technologies & Tools
+
+- C / C++
+- Python
+- Java
+- Git & GitHub
+- VS Code
+
+## 🌱 Currently Learning
+
+I'm currently working on strengthening my programming fundamentals and expanding my knowledge in software development, cybersecurity, and distributed systems.
+
+## 📌 Featured Projects
+
+Here are some of the projects I'm currently working on:
+
+- 🔹 Project 1
+- 🔹 Project 2
+- 🔹 Project 3
+
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: https://www.linkedin.com/in/karthikeyan-a-711335330/
+- 📧 Email: karthikeyanambayeram@gmail.com
+
+
+---
+
+⭐ Thanks for visiting my profile!
